@@ -8,11 +8,13 @@
     "dev": "vite",
     "build": "vite build",
     "start": "node .output/server/index.mjs",
-    "typecheck": "tsc -p ."
+    "typecheck": "tsc -p .",
+    "dev:local": "node scripts/wisp-local.ts & KW_WISP=ws://127.0.0.1:6001/ vite"
   },
   "devDependencies": {
     "@fontsource-variable/geist": "5.3.0",
     "@fontsource-variable/geist-mono": "5.3.0",
+    "@mercuryworkshop/wisp-js": "0.5.3",
     "@tailwindcss/vite": "4.3.5",
     "@types/node": "^24.19.2",
     "@types/react": "19.3.0",
